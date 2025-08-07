@@ -1,0 +1,12 @@
+streamlit
+opencv-python
+tensorflow
+keras
+pandas
+matplotlib
+seaborn
+bcrypt
+geocoder
+folium
+geopy
+requests
